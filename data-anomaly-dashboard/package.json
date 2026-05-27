@@ -1,0 +1,15 @@
+{
+  "name": "data-anomaly-dashboard",
+  "version": "1.0.0",
+  "description": "This project explores a business dataset consisting of invoices, estimates, and client data to uncover hidden anomalies, leaks, and insights.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

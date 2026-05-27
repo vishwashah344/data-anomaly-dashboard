@@ -1,0 +1,3421 @@
+{
+  "asOfDate": "2026-05-25",
+  "clients": [
+    {
+      "client_id": "C1001",
+      "name": "Apex Dental Group",
+      "actual_industry": "Legal",
+      "natural_industry": "Healthcare",
+      "industry_match": false,
+      "account_age_months": 4,
+      "primary_contact": "Casey Garcia",
+      "health": "at risk"
+    },
+    {
+      "client_id": "C1002",
+      "name": "Northstar Legal LLP",
+      "actual_industry": "Manufacturing",
+      "natural_industry": "Legal",
+      "industry_match": false,
+      "account_age_months": 95,
+      "primary_contact": "Sam Davis",
+      "health": "Good"
+    },
+    {
+      "client_id": "C1003",
+      "name": "Brightway Manufacturing",
+      "actual_industry": "Healthcare",
+      "natural_industry": "Manufacturing",
+      "industry_match": false,
+      "account_age_months": 4,
+      "primary_contact": "Casey Garcia",
+      "health": "Good"
+    },
+    {
+      "client_id": "C1004",
+      "name": "Coral Retail Co",
+      "actual_industry": "Education",
+      "natural_industry": "Retail",
+      "industry_match": false,
+      "account_age_months": 78,
+      "primary_contact": "Casey Davis",
+      "health": "good"
+    },
+    {
+      "client_id": "C1005",
+      "name": "Ironclad Construction",
+      "actual_industry": "Retail",
+      "natural_industry": "Construction",
+      "industry_match": false,
+      "account_age_months": 58,
+      "primary_contact": "Morgan Chen",
+      "health": "watch"
+    },
+    {
+      "client_id": "C1006",
+      "name": "Summit Realty",
+      "actual_industry": "Manufacturing",
+      "natural_industry": "Real Estate",
+      "industry_match": false,
+      "account_age_months": 90,
+      "primary_contact": "Taylor Kim",
+      "health": "Unknown"
+    },
+    {
+      "client_id": "C1007",
+      "name": "Vector Consulting",
+      "actual_industry": "Manufacturing",
+      "natural_industry": "Professional Services",
+      "industry_match": false,
+      "account_age_months": 28,
+      "primary_contact": "Sam Patel",
+      "health": "At Risk"
+    },
+    {
+      "client_id": "C1008",
+      "name": "Helping Hands Foundation",
+      "actual_industry": "Professional Services",
+      "natural_industry": "Nonprofit",
+      "industry_match": false,
+      "account_age_months": 13,
+      "primary_contact": "Taylor Kim",
+      "health": "At Risk"
+    },
+    {
+      "client_id": "C1009",
+      "name": "Riverside Academy",
+      "actual_industry": "Healthcare",
+      "natural_industry": "Education",
+      "industry_match": false,
+      "account_age_months": 94,
+      "primary_contact": "Sam Davis",
+      "health": "Unknown"
+    },
+    {
+      "client_id": "C1010",
+      "name": "Bluepoint Hospitality",
+      "actual_industry": "Legal",
+      "natural_industry": "Hospitality",
+      "industry_match": false,
+      "account_age_months": 71,
+      "primary_contact": "Taylor Garcia",
+      "health": "at risk"
+    },
+    {
+      "client_id": "C1011",
+      "name": "Greenfield Medical",
+      "actual_industry": "Legal",
+      "natural_industry": "Healthcare",
+      "industry_match": false,
+      "account_age_months": 6,
+      "primary_contact": "Morgan Patel",
+      "health": "WATCH"
+    },
+    {
+      "client_id": "C1012",
+      "name": "Mason & Associates",
+      "actual_industry": "Retail",
+      "natural_industry": "Legal",
+      "industry_match": false,
+      "account_age_months": 13,
+      "primary_contact": "Morgan Lopez",
+      "health": "Unknown"
+    },
+    {
+      "client_id": "C1013",
+      "name": "Precision Tooling Inc",
+      "actual_industry": "Real Estate",
+      "natural_industry": "Manufacturing",
+      "industry_match": false,
+      "account_age_months": 21,
+      "primary_contact": "Taylor Garcia",
+      "health": "At Risk"
+    },
+    {
+      "client_id": "C1014",
+      "name": "Marketplace Outfitters",
+      "actual_industry": "Construction",
+      "natural_industry": "Retail",
+      "industry_match": false,
+      "account_age_months": 90,
+      "primary_contact": "Jordan Garcia",
+      "health": "Good"
+    },
+    {
+      "client_id": "C1015",
+      "name": "Cornerstone Builders",
+      "actual_industry": "Manufacturing",
+      "natural_industry": "Construction",
+      "industry_match": false,
+      "account_age_months": 60,
+      "primary_contact": "Morgan Garcia",
+      "health": "Unknown"
+    },
+    {
+      "client_id": "C1016",
+      "name": "Horizon Properties",
+      "actual_industry": "Real Estate",
+      "natural_industry": "Real Estate",
+      "industry_match": true,
+      "account_age_months": 8,
+      "primary_contact": "Alex Brown",
+      "health": "WATCH"
+    },
+    {
+      "client_id": "C1017",
+      "name": "Pinnacle Advisors",
+      "actual_industry": "Professional Services",
+      "natural_industry": "Professional Services",
+      "industry_match": true,
+      "account_age_months": 35,
+      "primary_contact": "Casey Brown",
+      "health": "Good"
+    },
+    {
+      "client_id": "C1018",
+      "name": "Open Door Charity",
+      "actual_industry": "Retail",
+      "natural_industry": "Nonprofit",
+      "industry_match": false,
+      "account_age_months": 84,
+      "primary_contact": "Jamie Lopez",
+      "health": "Unknown"
+    },
+    {
+      "client_id": "C1019",
+      "name": "Westlake Schools",
+      "actual_industry": "Manufacturing",
+      "natural_industry": "Education",
+      "industry_match": false,
+      "account_age_months": 34,
+      "primary_contact": "Casey Kim",
+      "health": "watch"
+    },
+    {
+      "client_id": "C1020",
+      "name": "Lakeshore Inn",
+      "actual_industry": "Hospitality",
+      "natural_industry": "Hospitality",
+      "industry_match": true,
+      "account_age_months": 55,
+      "primary_contact": "Jamie Brown",
+      "health": "watch"
+    },
+    {
+      "client_id": "C1021",
+      "name": "MedTrust Partners",
+      "actual_industry": "Retail",
+      "natural_industry": "Healthcare",
+      "industry_match": false,
+      "account_age_months": 18,
+      "primary_contact": "Riley Patel",
+      "health": "good"
+    },
+    {
+      "client_id": "C1022",
+      "name": "Cole Litigation",
+      "actual_industry": "Healthcare",
+      "natural_industry": "Legal",
+      "industry_match": false,
+      "account_age_months": 15,
+      "primary_contact": "Jordan Davis",
+      "health": "watch"
+    },
+    {
+      "client_id": "C1023",
+      "name": "Forge Industries",
+      "actual_industry": "Hospitality",
+      "natural_industry": "Manufacturing",
+      "industry_match": false,
+      "account_age_months": 9,
+      "primary_contact": "Jamie Lopez",
+      "health": "Unknown"
+    },
+    {
+      "client_id": "C1024",
+      "name": "Threadcount Apparel",
+      "actual_industry": "Education",
+      "natural_industry": "Retail",
+      "industry_match": false,
+      "account_age_months": 33,
+      "primary_contact": "Alex Patel",
+      "health": "good"
+    },
+    {
+      "client_id": "C1025",
+      "name": "Bedrock Construction",
+      "actual_industry": "Education",
+      "natural_industry": "Construction",
+      "industry_match": false,
+      "account_age_months": 35,
+      "primary_contact": "Sam Kim",
+      "health": "At Risk"
+    },
+    {
+      "client_id": "C1026",
+      "name": "Skyline Holdings",
+      "actual_industry": "Professional Services",
+      "natural_industry": "Real Estate",
+      "industry_match": false,
+      "account_age_months": 21,
+      "primary_contact": "Alex Kim",
+      "health": "Unknown"
+    },
+    {
+      "client_id": "C1027",
+      "name": "Crestview Strategy",
+      "actual_industry": "Education",
+      "natural_industry": "Professional Services",
+      "industry_match": false,
+      "account_age_months": 23,
+      "primary_contact": "Sam Kim",
+      "health": "good"
+    },
+    {
+      "client_id": "C1028",
+      "name": "Hope Forward",
+      "actual_industry": "Education",
+      "natural_industry": "Nonprofit",
+      "industry_match": false,
+      "account_age_months": 78,
+      "primary_contact": "Jordan Brown",
+      "health": "WATCH"
+    },
+    {
+      "client_id": "C1029",
+      "name": "Lighthouse Academy",
+      "actual_industry": "Manufacturing",
+      "natural_industry": "Education",
+      "industry_match": false,
+      "account_age_months": 70,
+      "primary_contact": "Alex Brown",
+      "health": "good"
+    },
+    {
+      "client_id": "C1030",
+      "name": "Bayside Resort",
+      "actual_industry": "Nonprofit",
+      "natural_industry": "Hospitality",
+      "industry_match": false,
+      "account_age_months": 3,
+      "primary_contact": "Taylor Kim",
+      "health": "Good"
+    }
+  ],
+  "invoices": [
+    {
+      "invoice_id": "INV-9001",
+      "client_id": "C1028",
+      "client_name": "Hope Forward",
+      "issue_date": "2025-08-25",
+      "due_date": "2025-09-24",
+      "amount": 3964.18,
+      "status": "Paid",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9002",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2026-05-03",
+      "due_date": "2026-06-02",
+      "amount": 8329.52,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9003",
+      "client_id": "C1021",
+      "client_name": "MedTrust Partners",
+      "issue_date": "2025-02-05",
+      "due_date": "2025-04-06",
+      "amount": 252.34,
+      "status": "Overdue",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9004",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2025-08-31",
+      "due_date": "2025-10-30",
+      "amount": 7660.42,
+      "status": "Sent",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-10-30 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9005",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2025-11-07",
+      "due_date": "2026-01-06",
+      "amount": 6555.65,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9006",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-06-09",
+      "due_date": "2025-07-24",
+      "amount": 14743.13,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9007",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2026-03-02",
+      "due_date": "2026-05-01",
+      "amount": 13126.91,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9008",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-01-22",
+      "due_date": "2025-02-21",
+      "amount": 9172.26,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9009",
+      "client_id": "C1027",
+      "client_name": "Crestview Strategy",
+      "issue_date": "2025-09-08",
+      "due_date": "2025-09-23",
+      "amount": 3854.22,
+      "status": "Sent",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-09-23 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9010",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2026-01-11",
+      "due_date": "2026-02-25",
+      "amount": 21739.39,
+      "status": "Sent",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-02-25 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9011",
+      "client_id": "C1014",
+      "client_name": "Marketplace Outfitters",
+      "issue_date": "2026-02-27",
+      "due_date": "2026-04-28",
+      "amount": 970.22,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9012",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2025-08-26",
+      "due_date": "2025-10-10",
+      "amount": 3963.43,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9013",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2026-02-13",
+      "due_date": "2026-03-15",
+      "amount": 7222.08,
+      "status": "Overdue",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9014",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-02-13",
+      "due_date": "2025-03-15",
+      "amount": 20888.8,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9015",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-01-09",
+      "due_date": "2025-01-24",
+      "amount": 12136.19,
+      "status": "Overdue",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9016",
+      "client_id": "C1018",
+      "client_name": "Open Door Charity",
+      "issue_date": "2025-09-29",
+      "due_date": "2025-10-29",
+      "amount": 13623.45,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9017",
+      "client_id": "C1009",
+      "client_name": "Riverside Academy",
+      "issue_date": "2025-04-29",
+      "due_date": "2025-05-14",
+      "amount": 20628.98,
+      "status": "Paid",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9018",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2025-09-05",
+      "due_date": "2025-10-05",
+      "amount": 7847.95,
+      "status": "Paid",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9019",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-07-04",
+      "due_date": "2025-08-03",
+      "amount": 592.95,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9020",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2026-04-29",
+      "due_date": "2026-05-29",
+      "amount": 1029.23,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": [
+        {
+          "type": "PREMATURE_OVERDUE",
+          "desc": "Marked Overdue but due date is 2026-05-29 (after system as-of 2026-05-25)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9021",
+      "client_id": "C1016",
+      "client_name": "Horizon Properties",
+      "issue_date": "2025-08-14",
+      "due_date": "2025-09-13",
+      "amount": 1833.95,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9022",
+      "client_id": "C1016",
+      "client_name": "Horizon Properties",
+      "issue_date": "2025-02-07",
+      "due_date": "2025-03-24",
+      "amount": 10536.36,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9023",
+      "client_id": "C1004",
+      "client_name": "Coral Retail Co",
+      "issue_date": "2025-10-13",
+      "due_date": "2025-11-12",
+      "amount": 11836.68,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9024",
+      "client_id": "C1010",
+      "client_name": "Bluepoint Hospitality",
+      "issue_date": "2026-03-17",
+      "due_date": "2026-05-01",
+      "amount": 18557.46,
+      "status": "Sent",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-05-01 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9025",
+      "client_id": "C1021",
+      "client_name": "MedTrust Partners",
+      "issue_date": "2025-04-19",
+      "due_date": "2025-05-19",
+      "amount": 1058.56,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9026",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2025-12-19",
+      "due_date": "2026-02-02",
+      "amount": 1712.16,
+      "status": "Sent",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-02-02 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9027",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2025-04-30",
+      "due_date": "2025-05-30",
+      "amount": 1224.18,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9028",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-11-28",
+      "due_date": "2025-12-28",
+      "amount": 1380.93,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9029",
+      "client_id": "C1027",
+      "client_name": "Crestview Strategy",
+      "issue_date": "2025-10-19",
+      "due_date": "2025-11-18",
+      "amount": 4546.54,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9030",
+      "client_id": "C1016",
+      "client_name": "Horizon Properties",
+      "issue_date": "2025-08-13",
+      "due_date": "2025-08-28",
+      "amount": 20487.08,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9031",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2026-05-08",
+      "due_date": "2026-07-07",
+      "amount": 24163.37,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9032",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2026-01-23",
+      "due_date": "2026-02-22",
+      "amount": 811.65,
+      "status": "Overdue",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9033",
+      "client_id": "C1027",
+      "client_name": "Crestview Strategy",
+      "issue_date": "2025-09-09",
+      "due_date": "2025-09-24",
+      "amount": 811.01,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9034",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2025-09-11",
+      "due_date": "2025-10-11",
+      "amount": 1061.36,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9035",
+      "client_id": "C1009",
+      "client_name": "Riverside Academy",
+      "issue_date": "2025-06-15",
+      "due_date": "2025-06-30",
+      "amount": 1461.24,
+      "status": "Draft",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9036",
+      "client_id": "C1014",
+      "client_name": "Marketplace Outfitters",
+      "issue_date": "2025-01-28",
+      "due_date": "2025-02-27",
+      "amount": 5547.12,
+      "status": "Sent",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-02-27 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9037",
+      "client_id": "C1009",
+      "client_name": "Riverside Academy",
+      "issue_date": "2025-10-09",
+      "due_date": "2025-11-08",
+      "amount": 1405.97,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9038",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2025-03-23",
+      "due_date": "2025-04-22",
+      "amount": 916.09,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9039",
+      "client_id": "C1027",
+      "client_name": "Crestview Strategy",
+      "issue_date": "2025-03-20",
+      "due_date": "2025-04-19",
+      "amount": 3397.1,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9040",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2025-10-10",
+      "due_date": "2025-11-09",
+      "amount": 698.66,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9041",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2026-04-24",
+      "due_date": "2026-06-08",
+      "amount": 20342.87,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": [
+        {
+          "type": "PREMATURE_OVERDUE",
+          "desc": "Marked Overdue but due date is 2026-06-08 (after system as-of 2026-05-25)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9042",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2025-10-03",
+      "due_date": "2025-11-02",
+      "amount": 5087.46,
+      "status": "Paid",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9043",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-10-20",
+      "due_date": "2025-11-19",
+      "amount": 8742,
+      "status": "Overdue",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9044",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2026-02-10",
+      "due_date": "2026-04-11",
+      "amount": 8629.33,
+      "status": "Overdue",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9045",
+      "client_id": "C1028",
+      "client_name": "Hope Forward",
+      "issue_date": "2026-03-09",
+      "due_date": "2026-04-08",
+      "amount": 329.63,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9046",
+      "client_id": "C1016",
+      "client_name": "Horizon Properties",
+      "issue_date": "2026-02-05",
+      "due_date": "2026-03-07",
+      "amount": 6002.58,
+      "status": "Draft",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9047",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2025-11-17",
+      "due_date": "2026-01-16",
+      "amount": 17197.27,
+      "status": "Paid",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9048",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2026-04-17",
+      "due_date": "2026-05-17",
+      "amount": 1496.65,
+      "status": "Sent",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-05-17 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9049",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2025-12-22",
+      "due_date": "2026-01-21",
+      "amount": 1798.94,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9050",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2025-05-06",
+      "due_date": "2025-06-20",
+      "amount": 735.67,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9051",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2025-12-16",
+      "due_date": "2026-01-15",
+      "amount": 11947.2,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9052",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2025-01-05",
+      "due_date": "2025-02-04",
+      "amount": 5904.47,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9053",
+      "client_id": "C1021",
+      "client_name": "MedTrust Partners",
+      "issue_date": "2026-05-08",
+      "due_date": "2026-06-07",
+      "amount": 4469.43,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": [
+        {
+          "type": "PREMATURE_OVERDUE",
+          "desc": "Marked Overdue but due date is 2026-06-07 (after system as-of 2026-05-25)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9054",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2025-10-20",
+      "due_date": "2025-11-19",
+      "amount": 13018.92,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9055",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2026-03-19",
+      "due_date": "2026-05-18",
+      "amount": 23480.49,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9056",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2026-02-15",
+      "due_date": "2026-03-17",
+      "amount": 12260.66,
+      "status": "Sent",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-03-17 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9057",
+      "client_id": "C1004",
+      "client_name": "Coral Retail Co",
+      "issue_date": "2026-04-08",
+      "due_date": "2026-06-07",
+      "amount": 15493.99,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9058",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-06-01",
+      "due_date": "2025-07-01",
+      "amount": 10246.72,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9059",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-05-20",
+      "due_date": "2025-06-19",
+      "amount": 6860.48,
+      "status": "Sent",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-06-19 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9060",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2026-05-09",
+      "due_date": "2026-05-24",
+      "amount": 22622.39,
+      "status": "Draft",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9061",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2025-02-16",
+      "due_date": "2025-03-18",
+      "amount": 15731.36,
+      "status": "Sent",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-03-18 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9062",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-02-26",
+      "due_date": "2026-04-27",
+      "amount": 1422.38,
+      "status": "Overdue",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9063",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-11-09",
+      "due_date": "2025-12-09",
+      "amount": 15892.55,
+      "status": "Paid",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9064",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2025-01-24",
+      "due_date": "2025-02-08",
+      "amount": 9652.26,
+      "status": "Paid",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9065",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2025-12-10",
+      "due_date": "2026-02-08",
+      "amount": 17984.79,
+      "status": "Paid",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9066",
+      "client_id": "C1004",
+      "client_name": "Coral Retail Co",
+      "issue_date": "2026-03-03",
+      "due_date": "2026-04-02",
+      "amount": 12755.58,
+      "status": "Paid",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9067",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2026-05-02",
+      "due_date": "2026-06-01",
+      "amount": 19656.56,
+      "status": "Draft",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9068",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2025-05-22",
+      "due_date": "2025-06-21",
+      "amount": 1458.67,
+      "status": "Draft",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9069",
+      "client_id": "C1021",
+      "client_name": "MedTrust Partners",
+      "issue_date": "2025-11-02",
+      "due_date": "2025-11-17",
+      "amount": 24809.96,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9070",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-10-28",
+      "due_date": "2025-11-27",
+      "amount": 21164.27,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9071",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2025-10-04",
+      "due_date": "2025-11-03",
+      "amount": 1238.07,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9072",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2025-06-15",
+      "due_date": "2025-06-30",
+      "amount": 20609.21,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9073",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2026-02-03",
+      "due_date": "2026-03-05",
+      "amount": 16565.26,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9074",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2025-11-26",
+      "due_date": "2025-12-11",
+      "amount": 14827.49,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9075",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-08-16",
+      "due_date": "2025-08-31",
+      "amount": 1369.05,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9076",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2025-10-08",
+      "due_date": "2025-12-07",
+      "amount": 7965.08,
+      "status": "Overdue",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9077",
+      "client_id": "C1004",
+      "client_name": "Coral Retail Co",
+      "issue_date": "2026-02-11",
+      "due_date": "2026-04-12",
+      "amount": 22921.01,
+      "status": "Sent",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-04-12 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9078",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2026-03-31",
+      "due_date": "2026-04-30",
+      "amount": 14778.41,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9079",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2025-12-07",
+      "due_date": "2026-01-06",
+      "amount": 686.59,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9080",
+      "client_id": "C1014",
+      "client_name": "Marketplace Outfitters",
+      "issue_date": "2025-02-19",
+      "due_date": "2025-04-20",
+      "amount": 17458.3,
+      "status": "Overdue",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9081",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2025-03-04",
+      "due_date": "2025-04-03",
+      "amount": 20754.83,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9082",
+      "client_id": "C1010",
+      "client_name": "Bluepoint Hospitality",
+      "issue_date": "2025-06-30",
+      "due_date": "2025-07-15",
+      "amount": 951.29,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9083",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2025-02-28",
+      "due_date": "2025-03-30",
+      "amount": 22367.64,
+      "status": "Overdue",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9084",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2026-04-21",
+      "due_date": "2026-06-20",
+      "amount": 11067.07,
+      "status": "Sent",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9085",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2025-01-04",
+      "due_date": "2025-02-03",
+      "amount": 1330.82,
+      "status": "Sent",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-02-03 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9086",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2025-09-29",
+      "due_date": "2025-10-29",
+      "amount": 4448.7,
+      "status": "Sent",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-10-29 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9087",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2025-02-13",
+      "due_date": "2025-02-28",
+      "amount": 402.25,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9088",
+      "client_id": "C1014",
+      "client_name": "Marketplace Outfitters",
+      "issue_date": "2025-09-06",
+      "due_date": "2025-10-21",
+      "amount": 774.66,
+      "status": "Paid",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9089",
+      "client_id": "C1010",
+      "client_name": "Bluepoint Hospitality",
+      "issue_date": "2025-12-14",
+      "due_date": "2026-02-12",
+      "amount": 971.07,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9090",
+      "client_id": "C1001",
+      "client_name": "Apex Dental Group",
+      "issue_date": "2025-04-15",
+      "due_date": "2025-05-15",
+      "amount": 6487.77,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9091",
+      "client_id": "C1016",
+      "client_name": "Horizon Properties",
+      "issue_date": "2026-01-18",
+      "due_date": "2026-02-17",
+      "amount": 19962.41,
+      "status": "Overdue",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9092",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-03-18",
+      "due_date": "2026-05-17",
+      "amount": 1621.82,
+      "status": "Overdue",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9093",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2025-12-30",
+      "due_date": "2026-02-28",
+      "amount": 2248.63,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9094",
+      "client_id": "C1027",
+      "client_name": "Crestview Strategy",
+      "issue_date": "2025-12-20",
+      "due_date": "2026-01-19",
+      "amount": 12136.38,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9095",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-03-22",
+      "due_date": "2026-04-21",
+      "amount": 1169.55,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9096",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2025-04-10",
+      "due_date": "2025-05-10",
+      "amount": 656.43,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9097",
+      "client_id": "C1009",
+      "client_name": "Riverside Academy",
+      "issue_date": "2025-04-12",
+      "due_date": "2025-05-12",
+      "amount": 983.12,
+      "status": "Sent",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-05-12 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9098",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2025-10-16",
+      "due_date": "2025-11-30",
+      "amount": 17596.36,
+      "status": "Overdue",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9099",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2025-03-19",
+      "due_date": "2025-04-18",
+      "amount": 4374.35,
+      "status": "Overdue",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9100",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2025-02-07",
+      "due_date": "2025-03-09",
+      "amount": 1744.45,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9101",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2025-09-17",
+      "due_date": "2025-10-17",
+      "amount": 801.53,
+      "status": "Overdue",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9102",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-06-14",
+      "due_date": "2025-07-29",
+      "amount": 818.32,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9103",
+      "client_id": "C1021",
+      "client_name": "MedTrust Partners",
+      "issue_date": "2025-03-30",
+      "due_date": "2025-04-14",
+      "amount": 15470.17,
+      "status": "Overdue",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9104",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2026-04-15",
+      "due_date": "2026-05-15",
+      "amount": 703.64,
+      "status": "Draft",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9105",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2025-02-18",
+      "due_date": "2025-04-04",
+      "amount": 20303.47,
+      "status": "Overdue",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9106",
+      "client_id": "C1003",
+      "client_name": "Brightway Manufacturing",
+      "issue_date": "2025-10-26",
+      "due_date": "2025-12-25",
+      "amount": 24450.84,
+      "status": "Draft",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9107",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2025-12-29",
+      "due_date": "2026-01-13",
+      "amount": 602.46,
+      "status": "Draft",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9108",
+      "client_id": "C1021",
+      "client_name": "MedTrust Partners",
+      "issue_date": "2025-12-10",
+      "due_date": "2026-01-09",
+      "amount": 861.04,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9109",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-03-12",
+      "due_date": "2025-04-11",
+      "amount": 9719.39,
+      "status": "Sent",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-04-11 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9110",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2025-06-22",
+      "due_date": "2025-08-06",
+      "amount": 10758.2,
+      "status": "Sent",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-08-06 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9111",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2025-08-13",
+      "due_date": "2025-08-28",
+      "amount": 5896.36,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9112",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-08-18",
+      "due_date": "2025-09-17",
+      "amount": 3511.54,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9113",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2026-05-20",
+      "due_date": "2026-06-19",
+      "amount": 14491.83,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9114",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-11-06",
+      "due_date": "2025-12-06",
+      "amount": 1839.17,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9115",
+      "client_id": "C1028",
+      "client_name": "Hope Forward",
+      "issue_date": "2025-09-22",
+      "due_date": "2025-10-07",
+      "amount": 12637.45,
+      "status": "Paid",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9116",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-04-24",
+      "due_date": "2025-05-24",
+      "amount": 7548.07,
+      "status": "Overdue",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9117",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-05-25",
+      "due_date": "2026-06-09",
+      "amount": 23824.04,
+      "status": "Draft",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9118",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2025-01-20",
+      "due_date": "2025-02-19",
+      "amount": 22128.88,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9119",
+      "client_id": "C1001",
+      "client_name": "Apex Dental Group",
+      "issue_date": "2026-04-09",
+      "due_date": "2026-04-24",
+      "amount": 10541.83,
+      "status": "Overdue",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9120",
+      "client_id": "C1004",
+      "client_name": "Coral Retail Co",
+      "issue_date": "2026-02-02",
+      "due_date": "2026-03-04",
+      "amount": 12053.47,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9121",
+      "client_id": "C1004",
+      "client_name": "Coral Retail Co",
+      "issue_date": "2026-03-05",
+      "due_date": "2026-04-04",
+      "amount": 975.76,
+      "status": "Sent",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Client requested extension to next month",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-04-04 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9122",
+      "client_id": "C1014",
+      "client_name": "Marketplace Outfitters",
+      "issue_date": "2025-01-01",
+      "due_date": "2025-02-15",
+      "amount": 11184.34,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": [
+        {
+          "type": "PAID_BUT_DISPUTED",
+          "desc": "Marked Paid but notes say: \"Disputed — line item 3 under review\""
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9123",
+      "client_id": "C1003",
+      "client_name": "Brightway Manufacturing",
+      "issue_date": "2026-05-04",
+      "due_date": "2026-06-18",
+      "amount": 907.31,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9124",
+      "client_id": "C1021",
+      "client_name": "MedTrust Partners",
+      "issue_date": "2025-07-18",
+      "due_date": "2025-08-17",
+      "amount": 1605.57,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9125",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2026-01-23",
+      "due_date": "2026-02-22",
+      "amount": 13755.3,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9126",
+      "client_id": "C1016",
+      "client_name": "Horizon Properties",
+      "issue_date": "2025-11-20",
+      "due_date": "2025-12-20",
+      "amount": 1910.15,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9127",
+      "client_id": "C1002",
+      "client_name": "Northstar Legal LLP",
+      "issue_date": "2026-02-10",
+      "due_date": "2026-03-12",
+      "amount": 3551.37,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9128",
+      "client_id": "C1002",
+      "client_name": "Northstar Legal LLP",
+      "issue_date": "2026-01-21",
+      "due_date": "2026-03-22",
+      "amount": 21274.31,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9129",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-07-08",
+      "due_date": "2025-08-07",
+      "amount": 6331.5,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9130",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2025-09-12",
+      "due_date": "2025-10-12",
+      "amount": 21619.52,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9131",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2026-05-25",
+      "due_date": "2026-06-24",
+      "amount": 9361.17,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9132",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2026-01-03",
+      "due_date": "2026-02-02",
+      "amount": 15601.2,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9133",
+      "client_id": "C1009",
+      "client_name": "Riverside Academy",
+      "issue_date": "2025-11-24",
+      "due_date": "2025-12-09",
+      "amount": 14176.29,
+      "status": "Draft",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9134",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2026-03-11",
+      "due_date": "2026-04-25",
+      "amount": 1081.52,
+      "status": "Sent",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-04-25 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9135",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-05-02",
+      "due_date": "2026-06-16",
+      "amount": 2497.35,
+      "status": "Paid",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9136",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2025-03-12",
+      "due_date": "2025-04-26",
+      "amount": 677.03,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9137",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2025-07-18",
+      "due_date": "2025-09-01",
+      "amount": 353.09,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9138",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-09-09",
+      "due_date": "2025-10-09",
+      "amount": 15684.73,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9139",
+      "client_id": "C1028",
+      "client_name": "Hope Forward",
+      "issue_date": "2026-05-21",
+      "due_date": "2026-06-20",
+      "amount": 6112.01,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9140",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2026-04-20",
+      "due_date": "2026-06-19",
+      "amount": 1029.01,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9141",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-09-10",
+      "due_date": "2025-09-25",
+      "amount": 15945.9,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9142",
+      "client_id": "C1003",
+      "client_name": "Brightway Manufacturing",
+      "issue_date": "2025-06-08",
+      "due_date": "2025-07-08",
+      "amount": 6172.65,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9143",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2025-11-25",
+      "due_date": "2025-12-10",
+      "amount": 13856.75,
+      "status": "Draft",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9144",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2026-05-10",
+      "due_date": "2026-06-09",
+      "amount": 762.4,
+      "status": "Overdue",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Client requested extension to next month",
+      "anomalies": [
+        {
+          "type": "PREMATURE_OVERDUE",
+          "desc": "Marked Overdue but due date is 2026-06-09 (after system as-of 2026-05-25)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9145",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2025-03-24",
+      "due_date": "2025-04-23",
+      "amount": 24107.21,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9146",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-11-22",
+      "due_date": "2026-01-06",
+      "amount": 556.79,
+      "status": "Overdue",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9147",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2025-03-20",
+      "due_date": "2025-04-19",
+      "amount": 18287.36,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9148",
+      "client_id": "C1002",
+      "client_name": "Northstar Legal LLP",
+      "issue_date": "2026-05-01",
+      "due_date": "2026-06-30",
+      "amount": 11583.74,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9149",
+      "client_id": "C1001",
+      "client_name": "Apex Dental Group",
+      "issue_date": "2025-09-12",
+      "due_date": "2025-11-11",
+      "amount": 909.25,
+      "status": "Draft",
+      "line_items": "Phishing simulation; security awareness training (15 users)",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9150",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2025-02-07",
+      "due_date": "2025-04-08",
+      "amount": 277.89,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Net 30 — invoice sent via portal",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9151",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2026-03-18",
+      "due_date": "2026-05-17",
+      "amount": 7922.15,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9152",
+      "client_id": "C1018",
+      "client_name": "Open Door Charity",
+      "issue_date": "2025-02-24",
+      "due_date": "2025-03-26",
+      "amount": 514.26,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9153",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-03-19",
+      "due_date": "2026-05-03",
+      "amount": 7757.46,
+      "status": "Overdue",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9154",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2025-03-23",
+      "due_date": "2025-04-22",
+      "amount": 4534.3,
+      "status": "Paid",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9155",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2025-08-23",
+      "due_date": "2025-09-22",
+      "amount": 3793.82,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9156",
+      "client_id": "C1018",
+      "client_name": "Open Door Charity",
+      "issue_date": "2025-01-05",
+      "due_date": "2025-01-20",
+      "amount": 7235.96,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9157",
+      "client_id": "C1002",
+      "client_name": "Northstar Legal LLP",
+      "issue_date": "2025-10-19",
+      "due_date": "2025-12-03",
+      "amount": 9250.04,
+      "status": "Overdue",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9158",
+      "client_id": "C1027",
+      "client_name": "Crestview Strategy",
+      "issue_date": "2026-05-22",
+      "due_date": "2026-07-06",
+      "amount": 2272.27,
+      "status": "Paid",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9159",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2026-01-22",
+      "due_date": "2026-02-21",
+      "amount": 458.78,
+      "status": "Paid",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9160",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2026-02-16",
+      "due_date": "2026-03-18",
+      "amount": 875.13,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": [
+        {
+          "type": "PAID_BUT_DISPUTED",
+          "desc": "Marked Paid but notes say: \"Disputed — line item 3 under review\""
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9161",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2025-07-21",
+      "due_date": "2025-09-04",
+      "amount": 13718.35,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9162",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2025-06-03",
+      "due_date": "2025-07-03",
+      "amount": 3894.33,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9163",
+      "client_id": "C1028",
+      "client_name": "Hope Forward",
+      "issue_date": "2025-12-19",
+      "due_date": "2026-02-17",
+      "amount": 24440.2,
+      "status": "Overdue",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9164",
+      "client_id": "C1002",
+      "client_name": "Northstar Legal LLP",
+      "issue_date": "2025-10-26",
+      "due_date": "2025-11-25",
+      "amount": 5588.66,
+      "status": "Paid",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9165",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2026-05-01",
+      "due_date": "2026-06-30",
+      "amount": 342.86,
+      "status": "Paid",
+      "line_items": "Network audit; firewall config review; vulnerability scan",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9166",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2026-02-01",
+      "due_date": "2026-03-18",
+      "amount": 1396.68,
+      "status": "Sent",
+      "line_items": "Server maintenance Q1; patch management; backup verification",
+      "notes": "Bundled with prior month at client request",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2026-03-18 (has passed)."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9167",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-10-15",
+      "due_date": "2025-11-14",
+      "amount": 1497.56,
+      "status": "Overdue",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Disputed — line item 3 under review",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9168",
+      "client_id": "C1018",
+      "client_name": "Open Door Charity",
+      "issue_date": "2025-07-01",
+      "due_date": "2025-08-30",
+      "amount": 18936.25,
+      "status": "Paid",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9169",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2026-05-06",
+      "due_date": "2026-06-05",
+      "amount": 3440.24,
+      "status": "Sent",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9170",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-12-20",
+      "due_date": "2026-02-18",
+      "amount": 17528.29,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9171",
+      "client_id": "C1019",
+      "client_name": "Westlake Schools",
+      "issue_date": "2025-12-13",
+      "due_date": "2026-01-27",
+      "amount": 693.6,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9172",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2025-02-10",
+      "due_date": "2025-03-12",
+      "amount": 1401.21,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Client requested extension to next month",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9173",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2025-10-15",
+      "due_date": "2025-12-14",
+      "amount": 553.11,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9174",
+      "client_id": "C1029",
+      "client_name": "Lighthouse Academy",
+      "issue_date": "2025-09-29",
+      "due_date": "2025-10-29",
+      "amount": 15026.12,
+      "status": "Overdue",
+      "line_items": "Microsoft 365 licensing (10 seats); email migration; security baseline",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9175",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2025-03-12",
+      "due_date": "2025-03-27",
+      "amount": 10685,
+      "status": "Overdue",
+      "line_items": "VoIP rollout; phone system migration; user training",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9176",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2026-01-23",
+      "due_date": "2026-02-22",
+      "amount": 617.52,
+      "status": "Draft",
+      "line_items": "Annual contract renewal; price escalation per agreement",
+      "notes": "Per signed SOW dated previous quarter",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9177",
+      "client_id": "C1018",
+      "client_name": "Open Door Charity",
+      "issue_date": "2026-01-14",
+      "due_date": "2026-03-15",
+      "amount": 1742.44,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Late fee waived as courtesy",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9178",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-09-11",
+      "due_date": "2025-10-11",
+      "amount": 1417.59,
+      "status": "Paid",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "Discount applied per loyalty agreement",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9179",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2025-02-24",
+      "due_date": "2025-03-26",
+      "amount": 7929.15,
+      "status": "Paid",
+      "line_items": "Workstation refresh (5 units); imaging; deployment",
+      "notes": "Auto-pay failed; manual processing",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9180",
+      "client_id": "C1009",
+      "client_name": "Riverside Academy",
+      "issue_date": "2025-04-09",
+      "due_date": "2025-04-24",
+      "amount": 19020.85,
+      "status": "Paid",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "Waiting on PO from accounting dept",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9181",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2026-01-22",
+      "due_date": "2026-02-21",
+      "amount": 19698.44,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9182",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2026-03-22",
+      "due_date": "2026-04-21",
+      "amount": 18418.41,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9183",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2025-12-16",
+      "due_date": "2026-01-15",
+      "amount": 12930.44,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9184",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2026-02-08",
+      "due_date": "2026-03-10",
+      "amount": 20096.89,
+      "status": "Overdue",
+      "line_items": "Onsite visit — emergency response; cable management; switch replacement",
+      "notes": "URGENT: client mentioned cash flow issue",
+      "anomalies": []
+    },
+    {
+      "invoice_id": "INV-9185",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2025-07-20",
+      "due_date": "2025-08-19",
+      "amount": 4250,
+      "status": "Sent",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-08-19 (has passed)."
+        },
+        {
+          "type": "DUPLICATE_BILLING",
+          "desc": "Duplicate monthly managed services invoice issued within 3 days."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9186",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2025-07-23",
+      "due_date": "2025-08-22",
+      "amount": 4250,
+      "status": "Sent",
+      "line_items": "Monthly managed services; SLA tier 2; remote support hours",
+      "notes": "",
+      "anomalies": [
+        {
+          "type": "GHOST_OVERDUE",
+          "desc": "Marked Sent but due date was 2025-08-22 (has passed)."
+        },
+        {
+          "type": "DUPLICATE_BILLING",
+          "desc": "Duplicate monthly managed services invoice issued within 3 days."
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-9187",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2025-06-30",
+      "due_date": "2025-07-30",
+      "amount": 7800,
+      "status": "Draft",
+      "line_items": "Cloud backup setup; offsite replication; DR documentation",
+      "notes": "",
+      "anomalies": []
+    }
+  ],
+  "estimates": [
+    {
+      "estimate_id": "E5001",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-01-30",
+      "amount": 17756.5,
+      "status": "Pending",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5002",
+      "client_id": "C1025",
+      "client_name": "Bedrock Construction",
+      "issue_date": "2025-09-30",
+      "amount": 31634.88,
+      "status": "Lost",
+      "notes": "Scope creep concerns — flagged to PM",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5003",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2026-03-23",
+      "amount": 47511.97,
+      "status": "Won",
+      "notes": "Verbal yes, waiting on signed SOW",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5004",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2025-06-09",
+      "amount": 28069.72,
+      "status": "Pending",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5005",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-04-26",
+      "amount": 34387.25,
+      "status": "Lost",
+      "notes": "Client requested itemized breakdown",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5006",
+      "client_id": "C1003",
+      "client_name": "Brightway Manufacturing",
+      "issue_date": "2025-12-29",
+      "amount": 5747.3,
+      "status": "Won",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5007",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-05-23",
+      "amount": 19630.91,
+      "status": "Won",
+      "notes": "Budget approved Q3",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5008",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2026-02-06",
+      "amount": 18301.4,
+      "status": "Pending",
+      "notes": "Referral from existing client",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5009",
+      "client_id": "C1014",
+      "client_name": "Marketplace Outfitters",
+      "issue_date": "2025-07-30",
+      "amount": 38567.76,
+      "status": "Won",
+      "notes": "Client requested itemized breakdown",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5010",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-01-08",
+      "amount": 1348.26,
+      "status": "Won",
+      "notes": "Budget approved Q3",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5011",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2025-08-05",
+      "amount": 958.72,
+      "status": "Pending",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5012",
+      "client_id": "C1004",
+      "client_name": "Coral Retail Co",
+      "issue_date": "2025-01-26",
+      "amount": 2130.36,
+      "status": "Lost",
+      "notes": "Verbal yes, waiting on signed SOW",
+      "anomalies": [
+        {
+          "type": "LOST_BUT_APPROVED_NOTES",
+          "desc": "Marked Lost but notes say: \"Verbal yes, waiting on signed SOW\" (suggests approval)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5013",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2025-07-28",
+      "amount": 1714.1,
+      "status": "Lost",
+      "notes": "Client ghosted after second follow-up",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5014",
+      "client_id": "C1001",
+      "client_name": "Apex Dental Group",
+      "issue_date": "2025-07-19",
+      "amount": 12408.85,
+      "status": "Won",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5015",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-10-12",
+      "amount": 2154.68,
+      "status": "Won",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5016",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2025-10-05",
+      "amount": 6763.26,
+      "status": "Won",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5017",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2025-01-30",
+      "amount": 21503.87,
+      "status": "Won",
+      "notes": "Needs revised pricing",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Needs revised pricing\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5018",
+      "client_id": "C1028",
+      "client_name": "Hope Forward",
+      "issue_date": "2025-05-01",
+      "amount": 34938.64,
+      "status": "Won",
+      "notes": "Client requested itemized breakdown",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5019",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2025-02-11",
+      "amount": 10004.07,
+      "status": "Lost",
+      "notes": "Needs revised pricing",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5020",
+      "client_id": "C1023",
+      "client_name": "Forge Industries",
+      "issue_date": "2025-06-10",
+      "amount": 7749.43,
+      "status": "Pending",
+      "notes": "Referral from existing client",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5021",
+      "client_id": "C1030",
+      "client_name": "Bayside Resort",
+      "issue_date": "2026-01-20",
+      "amount": 36740.57,
+      "status": "Won",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Competitor came in 15% lower\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5022",
+      "client_id": "C1018",
+      "client_name": "Open Door Charity",
+      "issue_date": "2025-04-20",
+      "amount": 1764.71,
+      "status": "Lost",
+      "notes": "Referral from existing client",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5023",
+      "client_id": "C1010",
+      "client_name": "Bluepoint Hospitality",
+      "issue_date": "2025-03-22",
+      "amount": 25588.1,
+      "status": "Won",
+      "notes": "Client requested itemized breakdown",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5024",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2026-02-23",
+      "amount": 1886.51,
+      "status": "Pending",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5025",
+      "client_id": "C1029",
+      "client_name": "Lighthouse Academy",
+      "issue_date": "2025-02-24",
+      "amount": 2356.04,
+      "status": "Won",
+      "notes": "Referral from existing client",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5026",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-12-18",
+      "amount": 2085.59,
+      "status": "Won",
+      "notes": "Needs revised pricing",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Needs revised pricing\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5027",
+      "client_id": "C1014",
+      "client_name": "Marketplace Outfitters",
+      "issue_date": "2026-03-01",
+      "amount": 41989.17,
+      "status": "Pending",
+      "notes": "Decision delayed — board meeting next month",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5028",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2025-08-15",
+      "amount": 1879.2,
+      "status": "Won",
+      "notes": "Decision delayed — board meeting next month",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Decision delayed — board meeting next month\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5029",
+      "client_id": "C1018",
+      "client_name": "Open Door Charity",
+      "issue_date": "2025-01-19",
+      "amount": 2586.49,
+      "status": "Won",
+      "notes": "Scope creep concerns — flagged to PM",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Scope creep concerns — flagged to PM\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5030",
+      "client_id": "C1012",
+      "client_name": "Mason & Associates",
+      "issue_date": "2026-04-06",
+      "amount": 14666.36,
+      "status": "Lost",
+      "notes": "Needs revised pricing",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5031",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-12-08",
+      "amount": 12361.39,
+      "status": "Won",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5032",
+      "client_id": "C1005",
+      "client_name": "Ironclad Construction",
+      "issue_date": "2026-04-19",
+      "amount": 2824.7,
+      "status": "Pending",
+      "notes": "Client requested itemized breakdown",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5033",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2026-01-13",
+      "amount": 29409.96,
+      "status": "Lost",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5034",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-05-08",
+      "amount": 1167.01,
+      "status": "Lost",
+      "notes": "Budget approved Q3",
+      "anomalies": [
+        {
+          "type": "LOST_BUT_APPROVED_NOTES",
+          "desc": "Marked Lost but notes say: \"Budget approved Q3\" (suggests approval)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5035",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-04-13",
+      "amount": 2541.47,
+      "status": "Lost",
+      "notes": "Client requested itemized breakdown",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5036",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2025-04-09",
+      "amount": 6343.24,
+      "status": "Pending",
+      "notes": "Needs revised pricing",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5037",
+      "client_id": "C1017",
+      "client_name": "Pinnacle Advisors",
+      "issue_date": "2025-07-24",
+      "amount": 2198.8,
+      "status": "Won",
+      "notes": "Scope creep concerns — flagged to PM",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Scope creep concerns — flagged to PM\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5038",
+      "client_id": "C1006",
+      "client_name": "Summit Realty",
+      "issue_date": "2025-10-25",
+      "amount": 6185.6,
+      "status": "Pending",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5039",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-06-10",
+      "amount": 19047.6,
+      "status": "Lost",
+      "notes": "Scope creep concerns — flagged to PM",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5040",
+      "client_id": "C1002",
+      "client_name": "Northstar Legal LLP",
+      "issue_date": "2025-12-29",
+      "amount": 43227.88,
+      "status": "Won",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5041",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2025-12-10",
+      "amount": 8175.57,
+      "status": "Won",
+      "notes": "Referral from existing client",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5042",
+      "client_id": "C1022",
+      "client_name": "Cole Litigation",
+      "issue_date": "2026-03-11",
+      "amount": 32749.29,
+      "status": "Pending",
+      "notes": "Referral from existing client",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5043",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2025-12-23",
+      "amount": 4527.45,
+      "status": "Won",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5044",
+      "client_id": "C1029",
+      "client_name": "Lighthouse Academy",
+      "issue_date": "2025-03-31",
+      "amount": 2038.79,
+      "status": "Pending",
+      "notes": "Scope creep concerns — flagged to PM",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5045",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-08-09",
+      "amount": 10279.94,
+      "status": "Pending",
+      "notes": "Needs revised pricing",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5046",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-09-19",
+      "amount": 1682.97,
+      "status": "Won",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Competitor came in 15% lower\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5047",
+      "client_id": "C1010",
+      "client_name": "Bluepoint Hospitality",
+      "issue_date": "2025-09-21",
+      "amount": 2159.63,
+      "status": "Won",
+      "notes": "Scope creep concerns — flagged to PM",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Scope creep concerns — flagged to PM\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5048",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2026-02-17",
+      "amount": 3293.1,
+      "status": "Won",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": [
+        {
+          "type": "WON_BUT_FLAGGED_NOTES",
+          "desc": "Marked Won but notes say: \"Competitor came in 15% lower\" (suggests issues/loss)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5049",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2025-08-01",
+      "amount": 9908.05,
+      "status": "Pending",
+      "notes": "Client ghosted after second follow-up",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5050",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-03-17",
+      "amount": 2140.15,
+      "status": "Lost",
+      "notes": "Client ghosted after second follow-up",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5051",
+      "client_id": "C1008",
+      "client_name": "Helping Hands Foundation",
+      "issue_date": "2025-04-01",
+      "amount": 31259.25,
+      "status": "Lost",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5052",
+      "client_id": "C1015",
+      "client_name": "Cornerstone Builders",
+      "issue_date": "2025-03-10",
+      "amount": 49576.24,
+      "status": "Pending",
+      "notes": "Budget approved Q3",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5053",
+      "client_id": "C1020",
+      "client_name": "Lakeshore Inn",
+      "issue_date": "2026-02-22",
+      "amount": 44069.92,
+      "status": "Pending",
+      "notes": "Decision delayed — board meeting next month",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5054",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2026-03-18",
+      "amount": 23653.39,
+      "status": "Pending",
+      "notes": "",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5055",
+      "client_id": "C1016",
+      "client_name": "Horizon Properties",
+      "issue_date": "2025-11-17",
+      "amount": 1098.11,
+      "status": "Pending",
+      "notes": "Referral from existing client",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5056",
+      "client_id": "C1011",
+      "client_name": "Greenfield Medical",
+      "issue_date": "2026-04-03",
+      "amount": 23094.15,
+      "status": "Lost",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5057",
+      "client_id": "C1007",
+      "client_name": "Vector Consulting",
+      "issue_date": "2025-02-02",
+      "amount": 1537.17,
+      "status": "Lost",
+      "notes": "Client ghosted after second follow-up",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5058",
+      "client_id": "C1013",
+      "client_name": "Precision Tooling Inc",
+      "issue_date": "2026-04-09",
+      "amount": 15683.62,
+      "status": "Pending",
+      "notes": "Budget approved Q3",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5059",
+      "client_id": "C1001",
+      "client_name": "Apex Dental Group",
+      "issue_date": "2025-06-30",
+      "amount": 7679.84,
+      "status": "Won",
+      "notes": "Wants payment plan",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5060",
+      "client_id": "C1024",
+      "client_name": "Threadcount Apparel",
+      "issue_date": "2025-10-07",
+      "amount": 13773.74,
+      "status": "Pending",
+      "notes": "Budget approved Q3",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5061",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-01-15",
+      "amount": 14610.57,
+      "status": "Lost",
+      "notes": "Budget approved Q3",
+      "anomalies": [
+        {
+          "type": "LOST_BUT_APPROVED_NOTES",
+          "desc": "Marked Lost but notes say: \"Budget approved Q3\" (suggests approval)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5062",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-12-14",
+      "amount": 21568.42,
+      "status": "Lost",
+      "notes": "Budget approved Q3",
+      "anomalies": [
+        {
+          "type": "LOST_BUT_APPROVED_NOTES",
+          "desc": "Marked Lost but notes say: \"Budget approved Q3\" (suggests approval)"
+        }
+      ]
+    },
+    {
+      "estimate_id": "E5063",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-03-26",
+      "amount": 22288.6,
+      "status": "Lost",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5064",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-11-15",
+      "amount": 17080.1,
+      "status": "Lost",
+      "notes": "Client ghosted after second follow-up",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5065",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-10-31",
+      "amount": 17594.66,
+      "status": "Lost",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": []
+    },
+    {
+      "estimate_id": "E5066",
+      "client_id": "C1026",
+      "client_name": "Skyline Holdings",
+      "issue_date": "2025-02-12",
+      "amount": 18926.74,
+      "status": "Lost",
+      "notes": "Competitor came in 15% lower",
+      "anomalies": []
+    }
+  ]
+}

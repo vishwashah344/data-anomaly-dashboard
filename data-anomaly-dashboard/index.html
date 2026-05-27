@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revenue Recovery Engine & Data Audit Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <div class="brand-section">
+        <h1>Revenue Recovery Engine</h1>
+        <p>Advanced Financial & Pipeline Data Audit | As-Of: <span id="as-of-date-badge">2026-05-25</span></p>
+      </div>
+      <div class="meta-badge">
+        <span class="pulse"></span>
+        <span>Audit Status: 4 Critical Leak Areas Found</span>
+      </div>
+    </header>
+
+    <!-- Top Summary Stat Cards -->
+    <section class="stats-grid">
+      <div class="stat-card leak" onclick="switchTab('illusion')">
+        <div class="stat-card-header">
+          <span class="title">The Industry Illusion</span>
+          <span class="badge">Fatal Reporting Error</span>
+        </div>
+        <span class="value" id="illusion-stat">+$178.3K</span>
+        <span class="desc">Construction misclassified as Legal/Retail; actually #1 sector.</span>
+      </div>
+      <div class="stat-card ghost" onclick="switchTab('ghost')">
+        <div class="stat-card-header">
+          <span class="title">Ghost Overdue Cash</span>
+          <span class="badge">Uncollected Limbo</span>
+        </div>
+        <span class="value" id="ghost-stat">$157,535</span>
+        <span class="desc">21 invoices sitting in "Sent" status past due dates.</span>
+      </div>
+      <div class="stat-card dispute" onclick="switchTab('glitch')">
+        <div class="stat-card-header">
+          <span class="title">Duplications & Disputes</span>
+          <span class="badge">Billing Glitch</span>
+        </div>
+        <span class="value" id="dispute-stat">$9,375</span>
+        <span class="desc">Duplicate invoices issued & paid-but-disputed flags.</span>
+      </div>
+      <div class="stat-card pipeline" onclick="switchTab('estimates')">
+        <div class="stat-card-header">
+          <span class="title">Pipeline Mismatch</span>
+          <span class="badge">Leak Risk</span>
+        </div>
+        <span class="value" id="pipeline-stat">25 Won Est</span>
+        <span class="desc">Won sales estimates without invoices; lost estimates with approval.</span>
+      </div>
+    </section>
+
+    <!-- Main Dashboard Workspace -->
+    <main class="dashboard-content">
+      <!-- Sidebar Navigation -->
+      <aside class="nav-sidebar">
+        <div class="nav-item active" id="nav-illusion" onclick="switchTab('illusion')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M11 3.055A9.003 9.003 0 1020.945 13H11V3.055z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
+          </svg>
+          <span>Industry Illusion</span>
+        </div>
+        <div class="nav-item" id="nav-ghost" onclick="switchTab('ghost')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+          </svg>
+          <span>Ghost Overdue</span>
+        </div>
+        <div class="nav-item" id="nav-glitch" onclick="switchTab('glitch')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+          </svg>
+          <span>Billing Glitches</span>
+        </div>
+        <div class="nav-item" id="nav-estimates" onclick="switchTab('estimates')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Pipeline Audits</span>
+        </div>
+        <div class="nav-item" id="nav-chat" onclick="switchTab('chat')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+          </svg>
+          <span>Audit Chatbot</span>
+        </div>
+        <div class="nav-item" id="nav-recovery" onclick="switchTab('recovery')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+          </svg>
+          <span>Recovery Center</span>
+        </div>
+      </aside>
+
+      <!-- Main Dynamic Content Views -->
+      <section class="main-view">
+        
+        <!-- View 1: The Industry Illusion -->
+        <div class="tab-view" id="view-illusion">
+          <div class="view-header">
+            <div>
+              <h2>The Industry Illusion</h2>
+              <p>Compare the database's actual industry revenue reports with corrected natural classifications.</p>
+            </div>
+            <div class="view-actions">
+              <div class="toggle-switch-wrapper">
+                <span class="switch-label">Show Corrected (Natural) Data</span>
+                <label class="switch">
+                  <input type="checkbox" id="chart-toggle" onchange="toggleIndustryChart()">
+                  <span class="slider"></span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-container">
+            <div class="chart-header-row">
+              <span style="font-size: 0.9rem; color: var(--text-secondary);">
+                Active View: <strong id="chart-view-name" style="color: var(--text-primary);">Reported (Excel) Data</strong>
+              </span>
+              <span style="font-size: 0.85rem; color: var(--text-muted);">
+                Highlight: Correcting this flips Construction from near-last to first!
+              </span>
+            </div>
+            <!-- Bar list representing the SVG-like bars -->
+            <div class="industry-bar-list" id="industry-bars-root">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+
+        <!-- View 2: Ghost Overdue Invoices -->
+        <div class="tab-view" id="view-ghost" style="display: none;">
+          <div class="view-header">
+            <div>
+              <h2>Ghost Overdue Invoices</h2>
+              <p>Invoices marked "Sent" that have already passed their due dates. Follow up required immediately.</p>
+            </div>
+            <div class="view-actions">
+              <input type="text" class="search-input" id="ghost-search" placeholder="Search client or invoice..." oninput="filterGhostInvoices()">
+            </div>
+          </div>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Invoice ID</th>
+                  <th>Client</th>
+                  <th>Contact</th>
+                  <th>Due Date</th>
+                  <th>Days Overdue</th>
+                  <th>Amount</th>
+                  <th>Client Health</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="ghost-table-body">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- View 3: Billing Glitches & Disputes -->
+        <div class="tab-view" id="view-glitch" style="display: none;">
+          <div class="view-header">
+            <div>
+              <h2>Billing Glitches & Disputes</h2>
+              <p>Investigate invoice double-billings and paid invoices with unresolved disputes in the notes.</p>
+            </div>
+          </div>
+          
+          <h3 style="font-family: var(--font-display); margin-bottom: 1rem; color: var(--color-danger);">Duplicate Billing Detections</h3>
+          <div class="table-wrapper" style="margin-bottom: 2.5rem;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Invoice ID</th>
+                  <th>Client</th>
+                  <th>Issue Date</th>
+                  <th>Amount</th>
+                  <th>Line Items</th>
+                  <th>Glitches flagged</th>
+                </tr>
+              </thead>
+              <tbody id="glitch-duplicates-body">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="font-family: var(--font-display); margin-bottom: 1rem; color: var(--color-purple);">Paid Invoices with Active Disputes</h3>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Invoice ID</th>
+                  <th>Client</th>
+                  <th>Amount</th>
+                  <th>Line Items</th>
+                  <th>Notes (Dispute)</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="glitch-disputes-body">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- View 4: Sales Pipeline Audits -->
+        <div class="tab-view" id="view-estimates" style="display: none;">
+          <div class="view-header">
+            <div>
+              <h2>Sales Pipeline Audits</h2>
+              <p>Detect status inaccuracies in the Estimates sheet (e.g., estimates marked Won but lost in notes, or vice-versa).</p>
+            </div>
+            <div class="view-actions">
+              <select class="search-input" style="width: 180px;" id="estimate-filter" onchange="filterEstimates()">
+                <option value="ALL">All Mismatches</option>
+                <option value="WON_FLAGGED">Won but flagged notes</option>
+                <option value="LOST_APPROVED">Lost but approved notes</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Estimate ID</th>
+                  <th>Client</th>
+                  <th>Reported Status</th>
+                  <th>Notes / Reason</th>
+                  <th>Amount</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="estimates-table-body">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- View 5: Audit Chatbot Simulator -->
+        <div class="tab-view" id="view-chat" style="display: none;">
+          <div class="view-header">
+            <div>
+              <h2>Auditor Chatbot Simulator</h2>
+              <p>Argue with the data! Ask our cynical, zero-tolerance finance auditor AI agent questions about specific leaks.</p>
+            </div>
+          </div>
+
+          <div class="chat-container">
+            <div class="chat-messages" id="chat-messages-container">
+              <!-- Bubbles -->
+              <div class="chat-bubble bot">
+                Hey. I'm the Financial Auditor. I've crawled through your client, estimate, and invoice records. Some of what I found is shocking. Click a question below or write your own, and I'll tell you how much money you're leaving on the table.
+                <span class="time">Just now</span>
+              </div>
+            </div>
+            
+            <div class="chat-suggestions" id="chat-suggestions-root">
+              <!-- Dynamically populated suggestions -->
+            </div>
+
+            <div class="chat-input-row">
+              <input type="text" class="chat-input" id="chat-input-field" placeholder="Ask about client health, industry shift, double bills..." onkeydown="handleChatKey(event)">
+              <button class="chat-send-btn" onclick="sendChatMessage()">Query</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- View 6: Recovery Action Center -->
+        <div class="tab-view" id="view-recovery" style="display: none;">
+          <div class="view-header">
+            <div>
+              <h2>Revenue Action Center</h2>
+              <p>Take direct recovery action. Select a client to generate customized emails or PO requests for immediate dispatch.</p>
+            </div>
+          </div>
+
+          <div class="recovery-panel">
+            <div class="action-card">
+              <div class="action-card-header">
+                <span class="action-card-title">1. Choose Debtor or Issue</span>
+                <select class="search-input" id="recovery-selector" onchange="generateRecoveryTemplate()" style="width: 320px;">
+                  <!-- Dynamically populated with debtors & double bills -->
+                </select>
+              </div>
+              <div class="action-card-header" style="margin-top: 1rem; border-top: 1px solid var(--border-color); padding-top: 1rem;">
+                <span class="action-card-title">2. Generated Recovery Dispatch</span>
+                <button class="btn btn-primary" onclick="copyTemplate()">Copy to Clipboard</button>
+              </div>
+              <div class="template-box" id="recovery-template-box">
+                Select a client from the dropdown above to generate a recovery dispatch.
+              </div>
+              <p style="font-size: 0.8rem; color: var(--text-muted);">
+                * All generated templates draw exact client contact names, overdue balances, and invoice numbers from the audited database to ensure maximum collection success.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <!-- Detail Modal Popup -->
+  <div class="modal-overlay" id="detail-modal" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h2 id="modal-title" style="font-family: var(--font-display); font-size: 1.4rem; margin-bottom: 0.5rem;">Invoice Audit Details</h2>
+      <div id="modal-body">
+        <!-- Content dynamic -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
